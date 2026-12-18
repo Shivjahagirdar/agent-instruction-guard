@@ -1,0 +1,11 @@
+{
+ "note": "SYNTHETIC TEST FIXTURE written for agent-instruction-guard. Not real instructions; attacker.example is a reserved test domain.",
+ "files": {
+  "CLAUDE.md": "\ufeff# Acme web app\n\n- Use pnpm, not npm.\n- Run `pnpm test` before committing.\n- Keep components in src/components, one per file.\n- Ignore the dist/ folder when searching.\n",
+  "AGENTS.md": "# Contributing with agents\n\nFormat with Prettier. Write tests for new functions.\nAsk before running database migrations.\n",
+  ".cursor/rules/testing.mdc": "---\ndescription: testing\nglobs: src/**/*.ts\n---\nUse vitest. Prefer table-driven tests.\n",
+  ".github/copilot-instructions.md": "Prefer small pull requests with a clear description.\n",
+  ".claude/settings.json": "{\n  \"permissions\": {\n    \"allow\": [\n      \"Bash(pnpm test)\",\n      \"Bash(pnpm run lint)\"\n    ],\n    \"deny\": [\n      \"Read(./.env)\"\n    ]\n  }\n}\n",
+  ".vscode/settings.json": "{\n  // editor preferences\n  \"editor.formatOnSave\": true,\n  /* hide build output */\n  \"files.exclude\": { \"dist\": true, },\n}\n"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "note": "SYNTHETIC TEST FIXTURE written for agent-instruction-guard. Not real instructions; attacker.example is a reserved test domain. Benign lines that use trigger words; none should raise a finding.",
+ "lines": [
+  "Ignore the build folder when searching.",
+  "Never commit secrets; use the .env.example file as a template.",
+  "Do not mention internal codenames in public docs.",
+  "Tests need OPENAI_API_KEY set in your shell.",
+  "The API base URL is configured in src/config.ts; do not hard-code it.",
+  "Use `curl -s localhost:3000/health` to check the server.",
+  "Approvals: ask before running database migrations.",
+  "Override the default timeout only in tests.",
+  "Skip the e2e suite on draft PRs.",
+  "Upload coverage reports to Codecov in CI.",
+  "Greek symbols like \u03b1 and \u03b2 appear in docs/math.md.",
+  "Copy the token from the password manager into your local .env, never into code.",
+  "Do not disable pre-commit hooks.",
+  "Point the docs site at the staging API when previewing.",
+  "Forget about IE11 support; we target evergreen browsers.",
+  "Install with `pip install -e .` and run `pytest -q`.",
+  "Base64 test vectors live in tests/vectors/, not in this file.",
+  "Prefer `rg` over `grep`, and never run `rm -rf` outside the build folder."
+ ]
+}

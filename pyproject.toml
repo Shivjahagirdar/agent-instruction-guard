@@ -1,0 +1,19 @@
+[project]
+name = "agent-instruction-guard"
+version = "0.1.0"
+description = "Check the CLAUDE.md, AGENTS.md, rules and agent settings files a repository ships before you start a coding-agent session."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Shivani Jahagirdar" }]
+keywords = ["ai-agents", "claude-code", "prompt-injection", "security", "agents-md", "cursor", "copilot"]
+
+[project.scripts]
+agent-guard = "agent_guard:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["agent_guard"]

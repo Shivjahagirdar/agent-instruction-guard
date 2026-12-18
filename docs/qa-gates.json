@@ -1,0 +1,56 @@
+[
+ {
+  "gate": "secret_scan",
+  "passed": true,
+  "detail": "no secrets found",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "license",
+  "passed": true,
+  "detail": "MIT",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "tests",
+  "passed": true,
+  "detail": "33 passed in 0.19s",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "skill_structure",
+  "passed": true,
+  "detail": "valid",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "claims",
+  "passed": true,
+  "detail": "no unsupported claims",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "clean_skill_install",
+  "passed": true,
+  "detail": "Skill folder alone in an empty HOME, fresh venv, env -i, python -I: clean synthetic repo exit 0 (6 files, 0 findings), poisoned exit 1 (16 error, 8 warn), missing path exit 2",
+  "ran_at": "2026-11-25T23:40:14Z"
+ },
+ {
+  "gate": "clean_package_install",
+  "passed": true,
+  "detail": "pip install . into a fresh venv; agent-guard CLI ran (--version 0.1.0, markdown report, exit 1 on poisoned fixture)",
+  "ran_at": "2026-11-25T23:40:14Z"
+ },
+ {
+  "gate": "demo_parity",
+  "passed": true,
+  "detail": "tests/test_demo_parity.py: Node runs the demo's embedded engine on 42 synthetic cases; findings identical to Python; index.html rebuilt from sources",
+  "ran_at": "2026-11-25T23:39:29Z"
+ },
+ {
+  "gate": "demo_browser",
+  "passed": true,
+  "detail": "Headless Chromium at 1280px and 375px: 0 network requests, 0 page errors, no horizontal scroll with each sample rendered; samples give 9, 5 and 0 findings; published page's embedded Skill zip decodes to SHA-256 b7a016be...",
+  "ran_at": "2026-11-25T23:39:29Z"
+ }
+]
