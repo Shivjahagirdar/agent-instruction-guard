@@ -48,6 +48,7 @@ pre{font:13px/1.5 var(--mono);background:var(--code);padding:12px;border-radius:
 @media (max-width:720px){.grid2{grid-template-columns:1fr}.finding{grid-template-columns:52px 1fr}}
 .tablewrap{overflow-x:auto}
 </style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2f5d50"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
 <main>
@@ -193,5 +194,6 @@ python3 agent_guard.py . --fail-on warn   # CI</pre>
   }));
 })();
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>
